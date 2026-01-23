@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Certificados</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Mis Certificados</h1>
+            <p class="subtitle">Una colección de mis logros y certificaciones profesionales obtenidas a lo largo de mi carrera.</p>
+        </header>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="tecnologia">Tecnología</button>
+            <button class="filter-btn" data-filter="desarrollo">Desarrollo</button>
+            <button class="filter-btn" data-filter="diseño">Diseño</button>
+            <button class="filter-btn" data-filter="negocios">Negocios</button>
+            <button class="filter-btn" data-filter="idiomas">Idiomas</button>
+        </div>
+
+        <div class="certificates-grid" id="certificates-container">
+            <!-- Certificados se cargarán aquí con JavaScript -->
+        </div>
+
+        <footer>
+            <p>© <span id="current-year"></span> Mi Portafolio de Certificados</p>
+            <p>Total de certificados: <span id="certificate-count">0</span></p>
+        </footer>
+    </div>
+
+    <!-- Modal para vista detallada -->
+    <div class="modal" id="certificate-modal">
+        <div class="modal-content">
+            <div class="close-modal" id="close-modal">&times;</div>
+            <div class="modal-body" id="modal-body">
+                <!-- Contenido del modal se cargará con JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
